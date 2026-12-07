@@ -1,1 +1,1 @@
-<img width="640" height="360" alt="profile_cat" src="profile_cat.gif" />
+![profile_cat](https://raw.githubusercontent.com/QARDA-git/QARDA-git/main/profile_cat.gif)

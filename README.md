@@ -1,1 +1,2 @@
-![profilecat](https://raw.githubusercontent.com/QARDA-git/QARDA-git/main/profilecat.gif)
+### Merhaba, ben QARDA!
+![profilecat](./profilecat.gif)
